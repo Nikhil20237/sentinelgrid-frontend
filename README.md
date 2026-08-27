@@ -1,16 +1,33 @@
-# React + Vite
+# SentinelGrid — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Admin dashboard for SentinelGrid, a real-time infrastructure monitoring platform. Monitors personnel, vehicles, sensors, alerts, and analytics for a simulated facility.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React + Vite
+- REST API integration (Spring Boot backend)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features (Personnel module)
+- Live data fetched from backend REST API
+- Search by name/ID
+- Filter by department and status
+- Status badges (Active / Offline / Away / Unknown)
+- Loading and error states
 
-## React Compiler
+## Running locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Make sure the backend is running first: [sentinelgrid-core](https://github.com/Nikhil20237/sentinelgrid-core) on `http://localhost:8080`
 
-## Expanding the ESLint configuration
+2. Install and run:
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+App runs on `http://localhost:5173`
+
+## Roadmap
+- [x] Personnel monitoring (CRUD-ready UI)
+- [ ] Vehicle monitoring
+- [ ] Sensor monitoring
+- [ ] Alerts & anomaly detection
+- [ ] Real-time dashboard analytics
